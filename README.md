@@ -1,7 +1,6 @@
 # 👋 About Me:
 
-Passionate Computer Science student at SRM Institute | Building AI-powered solutions & full-stack applications | 9.8 CGPA | Former Head Boy leading 4000+ students
-
+Passionate Computer Science student at SRM Institute | Building AI-powered solutions & full-stack applications | 9.8 CGPA 
 [LinkedIn](https://www.linkedin.com/in/soham-siddhartha-mishra-ba1aa822a/)
 [GitHub](https://github.com/soham24m)
 
