@@ -1,51 +1,109 @@
-# 👋 About Me:
+<h1 align="center">Hi, I'm Soham Siddhartha Mishra </h1>
+<h3 align="center">AI/ML Engineer in the making | Full-Stack Developer | Builder of things that ship</h3>
 
-Passionate Computer Science student at SRM Institute | Building AI-powered solutions & full-stack applications | 9.8 CGPA 
-[LinkedIn](https://www.linkedin.com/in/soham-siddhartha-mishra-ba1aa822a/)
-[GitHub](https://github.com/soham24m)
-
-## 💻 Tech Stack:
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-## 🚀 Featured Projects:
-
-### DevPathAI
-AI-powered personalized learning platform for developers | 40% increase in user engagement
-
-### PolymerVerse
-Interactive educational platform for polymer chemistry | 35% improvement in student comprehension
-
-## 📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=soham24m&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=soham24m&theme=dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=soham24m&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 Achievements:
-- 🎯 Ranked among the top 3% of ~1.54 million candidates in JEE Main 2025
-- 🎓 98% in Class 10th, 91.4% in Class 12th CBSE Boards
-- 🏅 Exemplary Performance Award by CM of Jharkhand
-- 👔 Head Boy, St. Thomas School (4000+ students)
-- 🔬 President, Science Club & Quiz Club
-- ⭐ Selected in First Category at SRM Institute
+<p align="center">
+  <a href="https://soham-portfolio-one-coral.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/soham-siddhartha-mishra-ba1aa822a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:sohamsiddhartham@icloud.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
-💡 Always learning, always building!
+
+###  About Me
+
+I'm a Computer Science Engineering student at SRM Institute of Science and Technology, building AI-powered products that solve real business problems — not just tutorial projects. I like taking an idea from a blank repo to something a real user (or business) actually depends on: React/Next.js on the front end, Node/Python on the back end, and LLMs (OpenAI APIs, RAG, agents) doing the heavy lifting in between.
+
+I'm currently focused on deepening my ML fundamentals while shipping applied AI systems — the goal is to be equally comfortable training/fine-tuning a model and shipping the product around it.
+
+- 🔭 Currently building **Dike**, an AI-assisted legal research and document workspace
+- 🌱 Currently deepening my ML fundamentals (completed Andrew Ng's Machine Learning Specialization)
+- 💼 Leading coding initiatives as **Technical Lead** at GeeksforGeeks Student Community, SRMIST
+- ⚡ Fun fact: I once built a gesture-driven, dragon-themed 3D web experience because a normal portfolio felt boring
+
+---
+
+### Featured Projects
+
+**[BC Copilot](https://github.com/soham24m) — AI Operations Suite for Fashion Brands**
+`React` `Node.js` `OpenAI API` `MongoDB`
+An internal AI platform giving D2C fashion brands automated customer support, product-description generation, and review analysis — plus executive dashboards with natural-language querying over business data, replacing manual report pulls.
+
+**[Nidaan AI](https://github.com/soham24m) — Healthcare Assistant Platform**
+`React` `Python` `OpenAI API`
+An AI assistant that helps Parkinson's patients and caregivers understand symptoms, get answers to care questions, and manage day-to-day anxiety — designed with a low-friction interface for a non-technical user base.
+
+**[Dike](https://github.com/soham24m) — AI Legal Workspace**
+`React` `Node.js` `LLMs` `Vector Search`
+An AI-powered workspace for intelligent legal document search and research, using LLMs and vector search to cut manual research time. Architected for scalability and multi-user collaboration.
+
+**[Dance of the Dragons](https://github.com/soham24m) — Gesture-Driven Interactive Web Experience**
+`React` `TypeScript` `Tailwind CSS` `Framer Motion` `Three.js`
+An immersive, scroll/gesture-driven fantasy experience with cinematic transitions and 3D-accented UI, performance-optimized to keep Three.js scenes smooth across devices.
+
+> 📌 Pin these four repos on your profile so they're the first thing visitors see.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**AI & ML**
+![OpenAI](https://img.shields.io/badge/-OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![RAG](https://img.shields.io/badge/-RAG-4B5563?style=flat-square)
+![Agents](https://img.shields.io/badge/-AI%20Agents-4B5563?style=flat-square)
+
+**Frontend**
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+**Backend & Databases**
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+**Tools**
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+---
+
+### 📜 Certifications
+
+- Machine Learning Specialization — Andrew Ng / DeepLearning.AI & Stanford Online (Coursera)
+- Claude Code in Action — Anthropic
+- Full-Stack Web Development — Udemy
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=soham24m&show_icons=true&theme=default&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham24m&layout=compact&hide_border=true" height="165" />
+</p>
+
+---
+
+### 📫 Let's Connect
+
+I'm actively looking for AI/ML engineering roles and internships. If you're working on something interesting in applied AI, LLM systems, or full-stack + ML products, reach out — happy to talk.
+
+<p align="center">
+  <a href="mailto:sohamsiddhartham@icloud.com">Email</a> •
+  <a href="https://www.linkedin.com/in/soham-siddhartha-mishra-ba1aa822a">LinkedIn</a> •
+  <a href="https://soham-portfolio-one-coral.vercel.app">Portfolio</a>
+</p>
