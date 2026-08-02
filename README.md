@@ -1,87 +1,60 @@
-<h1 align="center">Hi, I'm Soham Siddhartha Mishra </h1>
-<h3 align="center">AI/ML Engineer in the making | Full-Stack Developer | Builder of things that ship</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://soham-portfolio-one-coral.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/soham-siddhartha-mishra-ba1aa822a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:sohamsiddhartham@icloud.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+# Soham Siddhartha Mishra
 
----
+**AI/ML Engineer · Full-Stack Developer**
 
-###  About Me
+[Portfolio](https://soham-portfolio-one-coral.vercel.app) · [LinkedIn](https://www.linkedin.com/in/soham-siddhartha-mishra-ba1aa822a) · [Email](mailto:sohamsiddhartham@icloud.com)
 
-I'm a Computer Science Engineering student at SRM Institute of Science and Technology, building AI-powered products that solve real business problems — not just tutorial projects. I like taking an idea from a blank repo to something a real user (or business) actually depends on: React/Next.js on the front end, Node/Python on the back end, and LLMs (OpenAI APIs, RAG, agents) doing the heavy lifting in between.
-
-I'm currently focused on deepening my ML fundamentals while shipping applied AI systems — the goal is to be equally comfortable training/fine-tuning a model and shipping the product around it.
-
-- 🔭 Currently building **Dike**, an AI-assisted legal research and document workspace
-- 🌱 Currently deepening my ML fundamentals (completed Andrew Ng's Machine Learning Specialization)
-- 💼 Leading coding initiatives as **Technical Lead** at GeeksforGeeks Student Community, SRMIST
-- ⚡ Fun fact: I once built a gesture-driven, dragon-themed 3D web experience because a normal portfolio felt boring
+</div>
 
 ---
 
-### Featured Projects
+## About
 
-**[BC Copilot](https://github.com/soham24m) — AI Operations Suite for Fashion Brands**
+Full-stack engineer building AI-powered products that solve real business problems. Shipped internal AI tools for automation, analytics, and customer-facing workflows — React/Next.js frontends, Node/Python backends, LLM integration (OpenAI APIs, RAG, agents). Comfortable owning a feature end-to-end in a fast-moving, ambiguous environment.
+
+Currently deepening ML fundamentals while shipping applied AI systems, with the goal of being equally comfortable training a model and building the product around it.
+
+---
+
+## Projects
+
+**BC Copilot — AI Operations Suite for Fashion Brands**
 `React` `Node.js` `OpenAI API` `MongoDB`
-An internal AI platform giving D2C fashion brands automated customer support, product-description generation, and review analysis — plus executive dashboards with natural-language querying over business data, replacing manual report pulls.
+Internal AI platform giving D2C fashion brands automated customer support, product-description generation, and review analysis in one operator dashboard. Executive dashboards with real-time KPIs and natural-language querying, replacing manual report pulls.
 
-**[Nidaan AI](https://github.com/soham24m) — Healthcare Assistant Platform**
+**Nidaan AI — Healthcare Assistant Platform**
 `React` `Python` `OpenAI API`
-An AI assistant that helps Parkinson's patients and caregivers understand symptoms, get answers to care questions, and manage day-to-day anxiety — designed with a low-friction interface for a non-technical user base.
+AI assistant helping Parkinson's patients and caregivers understand symptoms, get answers to care questions, and manage day-to-day anxiety. Low-friction interface designed for a non-technical user base.
 
-**[Dike](https://github.com/soham24m) — AI Legal Workspace**
+**Dike — AI Legal Workspace**
 `React` `Node.js` `LLMs` `Vector Search`
-An AI-powered workspace for intelligent legal document search and research, using LLMs and vector search to cut manual research time. Architected for scalability and multi-user collaboration.
+AI-powered workspace for intelligent legal document search, research, and repository management. LLMs and vector search applied to cut manual research time, architected for scalability and multi-user collaboration.
 
-**[Dance of the Dragons](https://github.com/soham24m) — Gesture-Driven Interactive Web Experience**
+**Dance of the Dragons — Gesture-Driven Interactive Web Experience**
 `React` `TypeScript` `Tailwind CSS` `Framer Motion` `Three.js`
-An immersive, scroll/gesture-driven fantasy experience with cinematic transitions and 3D-accented UI, performance-optimized to keep Three.js scenes smooth across devices.
-
-> 📌 Pin these four repos on your profile so they're the first thing visitors see.
+Immersive, scroll/gesture-driven fantasy experience with cinematic transitions and a 3D-accented, component-based UI. Optimized rendering and animation performance for smooth Three.js scenes across devices.
 
 ---
 
-### 🛠️ Tech Stack
+## Stack
 
-**Languages**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+**Languages** — Python, JavaScript, TypeScript, Java, C++
 
-**AI & ML**
-![OpenAI](https://img.shields.io/badge/-OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![RAG](https://img.shields.io/badge/-RAG-4B5563?style=flat-square)
-![Agents](https://img.shields.io/badge/-AI%20Agents-4B5563?style=flat-square)
+**AI & ML** — OpenAI APIs, LangChain, TensorFlow, RAG, AI Agents, Prompt Engineering
 
-**Frontend**
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+**Frontend** — React, Next.js, Tailwind CSS, Framer Motion, Three.js
 
-**Backend & Databases**
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+**Backend** — Node.js, Express.js, REST APIs
 
-**Tools**
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+**Databases** — MongoDB, PostgreSQL, Firebase
+
+**Tools** — Git, Docker, Vercel, Figma, Postman
 
 ---
 
-### 📜 Certifications
+## Certifications
 
 - Machine Learning Specialization — Andrew Ng / DeepLearning.AI & Stanford Online (Coursera)
 - Claude Code in Action — Anthropic
@@ -89,21 +62,21 @@ An immersive, scroll/gesture-driven fantasy experience with cinematic transition
 
 ---
 
-### 📊 GitHub Stats
+## GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=soham24m&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham24m&layout=compact&hide_border=true" height="165" />
-</p>
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=soham24m&show_icons=true&theme=default&hide_border=true&hide_title=true" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham24m&layout=compact&hide_border=true&hide_title=true" height="165" />
+
+</div>
 
 ---
 
-### 📫 Let's Connect
+<div align="center">
 
-I'm actively looking for AI/ML engineering roles and internships. If you're working on something interesting in applied AI, LLM systems, or full-stack + ML products, reach out — happy to talk.
+Open to AI/ML engineering roles and internships.
 
-<p align="center">
-  <a href="mailto:sohamsiddhartham@icloud.com">Email</a> •
-  <a href="https://www.linkedin.com/in/soham-siddhartha-mishra-ba1aa822a">LinkedIn</a> •
-  <a href="https://soham-portfolio-one-coral.vercel.app">Portfolio</a>
-</p>
+[Email](mailto:sohamsiddhartham@icloud.com) · [LinkedIn](https://www.linkedin.com/in/soham-siddhartha-mishra-ba1aa822a) · [Portfolio](https://soham-portfolio-one-coral.vercel.app)
+
+</div>
