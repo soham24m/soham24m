@@ -66,9 +66,9 @@ Immersive, scroll/gesture-driven fantasy experience with cinematic transitions a
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=soham24m&show_icons=true&theme=default&hide_border=true&hide_title=true" height="165" />
-<img src="https://streak-stats.demolab.com?user=soham24m&theme=default&hide_border=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham24m&layout=compact&hide_border=true&hide_title=true" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=soham24m&show_icons=true&theme=default&hide_border=true&hide_title=true" height="165" alt="GitHub Stats" />
+<img src="https://streak-stats.demolab.com?user=soham24m&theme=default&hide_border=true" height="165" alt="GitHub Streak Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham24m&layout=compact&hide_border=true&hide_title=true" height="165" alt="Top Languages" />
 
 </div>
 
