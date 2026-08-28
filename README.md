@@ -12,7 +12,7 @@
 
 ## About
 
-Full-stack engineer building AI-powered products that solve real business problems. Shipped internal AI tools for automation, analytics, and customer-facing workflows — React/Next.js frontends, Node/Python backends, LLM integration (OpenAI APIs, RAG, agents). Comfortable owning a feature end-to-end in a fast-moving, ambiguous environment.
+Fullstack engineer building AI-powered products that solve real business problems. Shipped internal AI tools for automation, analytics, and customer-facing workflows — React/Next.js frontends, Node/Python backends, LLM integration (OpenAI APIs, RAG, agents). Comfortable owning a feature end-to-end in a fast-moving, ambiguous environment.
 
 Currently deepening ML fundamentals while shipping applied AI systems, with the goal of being equally comfortable training a model and building the product around it.
 
